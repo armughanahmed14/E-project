@@ -1,21 +1,87 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-*{
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
 
-.top-bar{
-    padding: 10px;
+.top-bar {
     background-color: #333333;
+    padding: 10px 0;
 }
 
-.top-bar p{
+.top-bar p {
     color: white;
-    margin-left: 50px;
     font-size: 12px;
     letter-spacing: 1px;
+    margin: 0;
 }
 
 
+.navbar {
+    min-height: 80px;
+    border-bottom: 1px solid #C8B9AA;
+}
+
+.navbar-brand img {
+    width: 195px;
+    height: 60px;
+    object-fit: contain;
+}
+
+
+.navbar-nav {
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    color: #333333;
+    font-size: 15px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #C8B9AA;
+}
+
+
+.appointment-btn {
+    background-color: #F4D8CC;
+    border: 1px solid #C8B9AA;
+    color: #333333;
+    padding: 14px 12px;
+    text-decoration: none;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.appointment-btn:hover {
+    background-color: #C8B9AA;
+    color: white;
+}
+
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        padding: 15px 0;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+    }
+
+    .navbar-nav .nav-link {
+        margin: 5px 0;
+    }
+
+    .appointment-btn {
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+}
